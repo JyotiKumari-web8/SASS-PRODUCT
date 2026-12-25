@@ -105,3 +105,20 @@ npm run dev
 - **All 5 Softwares**: `http://localhost:5000/scripts`
 - **Admin Control Hub**: `http://localhost:5000/admin`
 - **API Health**: `http://localhost:5000/api/health`
+
+---
+
+## 🌐 Live Demo
+
+[View Live Website](https://sass-product-two.vercel.app/)
+
+## 👩‍💻 Project Contributors
+
+This project was collaboratively developed by:
+
+- Jyoti Kumari(https://github.com/JyotiKumari-web8)
+- Hritik Raushan(https://github.com/HritikRaushan-web)
+
+## Original Repository
+
+[View Original Repository](https://github.com/JyotiKumari-web8/SASS-PRODUCT)
