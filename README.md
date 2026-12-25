@@ -105,3 +105,33 @@ npm run dev
 - **All 5 Softwares**: `http://localhost:5000/scripts`
 - **Admin Control Hub**: `http://localhost:5000/admin`
 - **API Health**: `http://localhost:5000/api/health`
+
+# SASS PRODUCT
+
+A collaborative project developed by **Jyoti Kumari and Hritik Raushan**.
+
+## 🌐 Live Demo
+
+[Click Here to Visit Live Website](YOUR_VERCEL_URL)
+
+## 👩‍💻 Project Contributors
+
+**1. Jyoti Kumari**
+- GitHub: [@JyotiKumari-web8](https://github.com/JyotiKumari-web8)
+
+**2. Hritik Raushan**
+- GitHub: [@HritikRaushan-web](https://github.com/HritikRaushan-web)
+
+## 📂 Original Repository
+
+[View Original GitHub Repository](https://github.com/JyotiKumari-web8/SASS-PRODUCT)
+
+## 🤝 Collaboration
+
+This project was collaboratively developed by Jyoti Kumari and Hritik Raushan. Both contributors worked on the same project, sharing development work and collaborating to build the application.
+
+## 🚀 Deployment
+
+The project is deployed using Vercel.
+
+**Technologies Used:** React, JavaScript, CSS, and other project dependencies.
